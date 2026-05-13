@@ -1,0 +1,115 @@
+{
+  "tasks": {
+    "alphabet": {
+      "task": "alphabet",
+      "best_model": "MLP (128, 64)",
+      "test_accuracy": 0.8377693282636248,
+      "all_models": {
+        "MLP (128, 64)": 0.8377693282636248,
+        "Random Forest": 0.7503168567807351
+      },
+      "classes": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "top_confusions": [
+        {
+          "true": "Y",
+          "predicted_as": "U",
+          "count": 53
+        },
+        {
+          "true": "E",
+          "predicted_as": "C",
+          "count": 46
+        },
+        {
+          "true": "M",
+          "predicted_as": "N",
+          "count": 46
+        },
+        {
+          "true": "Z",
+          "predicted_as": "Q",
+          "count": 27
+        },
+        {
+          "true": "C",
+          "predicted_as": "O",
+          "count": 12
+        }
+      ]
+    },
+    "numbers": {
+      "task": "numbers",
+      "best_model": "MLP (128, 64)",
+      "test_accuracy": 0.8388888888888889,
+      "all_models": {
+        "MLP (128, 64)": 0.8388888888888889,
+        "Random Forest": 0.75
+      },
+      "classes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "top_confusions": [
+        {
+          "true": "7",
+          "predicted_as": "2",
+          "count": 11
+        },
+        {
+          "true": "3",
+          "predicted_as": "2",
+          "count": 11
+        },
+        {
+          "true": "4",
+          "predicted_as": "6",
+          "count": 9
+        },
+        {
+          "true": "6",
+          "predicted_as": "4",
+          "count": 5
+        },
+        {
+          "true": "8",
+          "predicted_as": "5",
+          "count": 5
+        }
+      ]
+    }
+  }
+}
